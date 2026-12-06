@@ -36,14 +36,14 @@ every artifact in this exercise and every downstream consumer:
 3. **Signing is keyless (OIDC → Fulcio).** The identity on the
    certificate is the workload identity of the CI job that produced
    the build; no long-lived signing key to rotate, lose, or leak
-   ([Sigstore — keyless signing](https://docs.sigstore.dev/signing/overview/)).
+   ([Sigstore — keyless signing](http://web.archive.org/web/20240907231041/https://docs.sigstore.dev/signing/overview/)).
    This is the application of [`../SOLUTION.md`](../SOLUTION.md)
    §Cross-exercise design decisions ("no long-lived credentials")
    to the signing pipeline.
 4. **Attestations are stored in the registry alongside the image**
    (OCI 1.1 referrers API or cosign's tag-based convention) so the
    admission gate only has to talk to the registry
-   ([cosign — attestation storage](https://docs.sigstore.dev/signing/other_types/#in-toto-attestations)).
+   ([cosign — attestation storage](http://web.archive.org/web/20240815053219/http://web.archive.org/web/20240815053219/https://docs.sigstore.dev/signing/other_types/)).
 5. **Verification happens at admission time, not at promotion
    time.** A Kyverno or Gatekeeper policy evaluates the attestation
    on every Pod create. An image without a valid attestation —
@@ -417,9 +417,9 @@ item 3) and narrowed to this exercise:
 - [SLSA v1.0 — Requirements](https://slsa.dev/spec/v1.0/requirements).
   Field-level reference for the provenance attestation the pipeline
   emits.
-- [Sigstore — Keyless signing overview](https://docs.sigstore.dev/signing/overview/).
+- [Sigstore — Keyless signing overview](http://web.archive.org/web/20240907231041/https://docs.sigstore.dev/signing/overview/).
   Authoritative for the OIDC → Fulcio → cosign flow in §2.1.
-- [Sigstore — In-toto attestations](https://docs.sigstore.dev/signing/other_types/).
+- [Sigstore — In-toto attestations](http://web.archive.org/web/20240815053219/https://docs.sigstore.dev/signing/other_types/).
   Authoritative for `cosign attest` and the predicate types
   referenced in §2.2.
 - [slsa-framework/slsa-github-generator](https://github.com/slsa-framework/slsa-github-generator)
