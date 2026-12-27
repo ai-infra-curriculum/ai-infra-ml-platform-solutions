@@ -43,7 +43,7 @@ every artifact in this exercise and every downstream consumer:
 4. **Attestations are stored in the registry alongside the image**
    (OCI 1.1 referrers API or cosign's tag-based convention) so the
    admission gate only has to talk to the registry
-   ([cosign — attestation storage](http://web.archive.org/web/20240815053219/http://web.archive.org/web/20240815053219/https://docs.sigstore.dev/signing/other_types/)).
+   ([cosign — attestation storage](http://web.archive.org/web/20240815053219/http://web.archive.org/web/20240815053219/http://web.archive.org/web/20240815053219/https://docs.sigstore.dev/signing/other_types/)).
 5. **Verification happens at admission time, not at promotion
    time.** A Kyverno or Gatekeeper policy evaluates the attestation
    on every Pod create. An image without a valid attestation —
@@ -419,7 +419,7 @@ item 3) and narrowed to this exercise:
   emits.
 - [Sigstore — Keyless signing overview](http://web.archive.org/web/20240907231041/https://docs.sigstore.dev/signing/overview/).
   Authoritative for the OIDC → Fulcio → cosign flow in §2.1.
-- [Sigstore — In-toto attestations](http://web.archive.org/web/20240815053219/https://docs.sigstore.dev/signing/other_types/).
+- [Sigstore — In-toto attestations](http://web.archive.org/web/20240815053219/http://web.archive.org/web/20240815053219/https://docs.sigstore.dev/signing/other_types/).
   Authoritative for `cosign attest` and the predicate types
   referenced in §2.2.
 - [slsa-framework/slsa-github-generator](https://github.com/slsa-framework/slsa-github-generator)
